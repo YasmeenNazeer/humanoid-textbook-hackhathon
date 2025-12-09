@@ -1,0 +1,25 @@
+Gazebo vs Unity Simulation Environments Comparison
+
++---------------------------+---------------------------+
+|        GAZEBO           |          UNITY            |
++---------------------------+---------------------------+
+| - Specialized for        | - Game engine adapted    |
+|   robotics simulation    |   for robotics           |
+| - Physics optimized      | - Advanced graphics      |
+|   for robots             |   and visualization      |
+| - Deep ROS integration   | - VR/AR capabilities     |
+| - Open source            | - Cross-platform         |
+| - Standard in robotics   |   deployment             |
+|   research               | - Unity Asset Store      |
+| - Realistic physics      |   for components         |
+|   for robotic systems    |                          |
++---------------------------+---------------------------+
+| Use Cases:               | Use Cases:               |
+| - Algorithm testing      | - Perception algorithm   |
+| - Robot behavior         |   testing in realistic   |
+|   validation             |   environments           |
+| - Sensor simulation      | - Human-robot interaction|
+| - Motion planning        | - VR/AR teleoperation    |
+| - Cost-effective         | - Synthetic dataset      |
+|   testing                |   generation             |
++---------------------------+---------------------------+

@@ -1,0 +1,35 @@
+# VLA Integration Diagram
+
+Visual representation of how Vision, Language, and Action systems integrate:
+
+```
++----------------+        +----------------+        +----------------+
+|   Vision       |        |   Language     |        |   Action       |
+|   System       |        |   System       |        |   System       |
+|                |        |                |        |                |
+| • Object       |        | • Command      |        | • Task         |
+|   Detection    |------->|   Parsing      |------->|   Execution    |
+| • Scene        |        | • Intent       |        | • Motion       |
+|   Understanding|        |   Classification|        |   Planning     |
++----------------+        +----------------+        +----------------+
+         |                         |                         |
+         v                         v                         v
++------------------------------------------------------------------+
+|                    Fusion & Decision Making                      |
+|  • Multimodal Understanding                                      |
+|  • Context Integration                                           |
+|  • Action Selection                                              |
++------------------------------------------------------------------+
+         |
+         v
++----------------+
+|   Robot        |
+|   Platform     |
+|                |
+| • Navigation   |
+| • Manipulation |
+| • Interaction  |
++----------------+
+```
+
+This illustrates the flow of information in a Vision-Language-Action system.

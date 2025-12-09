@@ -1,55 +1,59 @@
-# [PROJECT_NAME] Constitution
-<!-- Example: Spec Constitution, TaskFlow Constitution, etc. -->
+<!-- SYNC IMPACT REPORT
+Version change: N/A (first creation) → 1.0.0
+Modified principles: None (new document)
+Added sections: All principles and sections are newly created for this textbook
+Removed sections: None
+Templates requiring updates:
+- ✅ plan-template.md: Contains "Constitution Check" which will need to reference Physical AI & Humanoid Robotics principles
+- ✅ spec-template.md: No changes needed - generic template
+- ✅ tasks-template.md: No changes needed - generic template
+- ❌ Commands: No command files found to check
+- ✅ README.md: No references to constitution principles found
+Follow-up TODOs:
+- Update "RATIFICATION_DATE" and "LAST_AMENDED_DATE" with actual dates when constitution is formally adopted
+- Consider creating specific command files for textbook development if needed
+-->
+# Physical AI & Humanoid Robotics Textbook Constitution
 
 ## Core Principles
 
-### [PRINCIPLE_1_NAME]
-<!-- Example: I. Library-First -->
-[PRINCIPLE_1_DESCRIPTION]
-<!-- Example: Every feature starts as a standalone library; Libraries must be self-contained, independently testable, documented; Clear purpose required - no organizational-only libraries -->
+### I. Technical Accuracy & Verification
+All content must be technically accurate and verified through practical implementation; Claims about ROS 2, Gazebo, Isaac, VLA, and humanoid robotics must be fact-checked and validated on actual hardware/simulators; No hallucinated physics or robotics information permitted.
+<!-- Rationale: Physical AI and robotics require precise technical understanding. Inaccurate information can mislead students and cause dangerous real-world implementations. -->
 
-### [PRINCIPLE_2_NAME]
-<!-- Example: II. CLI Interface -->
-[PRINCIPLE_2_DESCRIPTION]
-<!-- Example: Every library exposes functionality via CLI; Text in/out protocol: stdin/args → stdout, errors → stderr; Support JSON + human-readable formats -->
+### II. Reproducible Content & Code Samples
+All code examples, diagrams, and simulation workflows must be reproducible by readers with specified hardware; Each chapter must include runnable examples that work in ROS 2, Gazebo, and Isaac environments; All code samples undergo verification testing before inclusion.
+<!-- Rationale: Students must be able to follow along with practical implementations. Reproducibility is essential for educational effectiveness. -->
 
-### [PRINCIPLE_3_NAME]
-<!-- Example: III. Test-First (NON-NEGOTIABLE) -->
-[PRINCIPLE_3_DESCRIPTION]
-<!-- Example: TDD mandatory: Tests written → User approved → Tests fail → Then implement; Red-Green-Refactor cycle strictly enforced -->
+### III. Pedagogical Clarity (NON-NEGOTIABLE)
+Content must be accessible to students with appropriate prerequisites; Technical concepts explained through clear analogies, diagrams, and step-by-step approaches; Complex topics broken down into digestible sections with practical applications.
+<!-- Rationale: The intersection of AI and robotics is complex. Clear pedagogy ensures student comprehension and success. -->
 
-### [PRINCIPLE_4_NAME]
-<!-- Example: IV. Integration Testing -->
-[PRINCIPLE_4_DESCRIPTION]
-<!-- Example: Focus areas requiring integration tests: New library contract tests, Contract changes, Inter-service communication, Shared schemas -->
+### IV. Hardware-First Approach
+All concepts tied to real hardware (Jetson Orin, RealSense, Unitree robots, etc.); Theory grounded in practical implementation; Weekly progression from simulation to real-world applications.
+<!-- Rationale: Physical AI is inherently tied to hardware. Learning must be grounded in real implementations, not purely theoretical frameworks. -->
 
-### [PRINCIPLE_5_NAME]
-<!-- Example: V. Observability, VI. Versioning & Breaking Changes, VII. Simplicity -->
-[PRINCIPLE_5_DESCRIPTION]
-<!-- Example: Text I/O ensures debuggability; Structured logging required; Or: MAJOR.MINOR.BUILD format; Or: Start simple, YAGNI principles -->
+### V. Structured Curriculum Alignment
+Content strictly aligned with 13-week curriculum progression; Modules and chapters correspond to specific timeframes and learning objectives; Each section builds upon previous knowledge with clear prerequisites.
+<!-- Rationale: Systematic progression ensures students build knowledge in logical order and complete the course successfully. -->
 
-### [PRINCIPLE_6_NAME]
+### VI. Safety & Verification Standards
+All robotics procedures follow safety protocols; Robot interaction guidelines include fail-safe mechanisms; All simulation-to-reality transfer scenarios include safety checks.
+<!-- Rationale: Working with physical robots presents safety risks that must be addressed proactively to protect students and equipment. -->
 
+## Additional Technical Requirements
 
-[PRINCIPLE__DESCRIPTION]
+Mandatory use of ROS 2, NVIDIA Isaac, Gazebo, Unity for simulation; Jetson Orin/NVIDIA hardware integration; RealSense camera, IMU, microphone integration; Support for Unitree Go2, G1, OP3 robot platforms.
+<!-- Technology stack requirements, compliance with specific robotics platforms and hardware -->
 
-## [SECTION_2_NAME]
-<!-- Example: Additional Constraints, Security Requirements, Performance Standards, etc. -->
+## Content Development Workflow
 
-[SECTION_2_CONTENT]
-<!-- Example: Technology stack requirements, compliance standards, deployment policies, etc. -->
-
-## [SECTION_3_NAME]
-<!-- Example: Development Workflow, Review Process, Quality Gates, etc. -->
-
-[SECTION_3_CONTENT]
-<!-- Example: Code review requirements, testing gates, deployment approval process, etc. -->
+Weekly lesson structure with hands-on labs; Code examples tested on target hardware configurations; Regular fact-checking against authoritative ROS 2, Isaac documentation; Authoring team includes robotics practitioners.
+<!-- Content review requirements, testing protocols, authoring team expertise requirements -->
 
 ## Governance
-<!-- Example: Constitution supersedes all other practices; Amendments require documentation, approval, migration plan -->
 
-[GOVERNANCE_RULES]
-<!-- Example: All PRs/reviews must verify compliance; Complexity must be justified; Use [GUIDANCE_FILE] for runtime development guidance -->
+All content must comply with accuracy standards; Chapters undergo technical review by robotics domain experts; Content updates synchronized with ROS 2, Isaac platform releases; Curriculum validated through pilot courses.
+<!-- All PRs/reviews must verify compliance; Complexity must be justified; Use [GUIDANCE_FILE] for runtime development guidance -->
 
-**Version**: [CONSTITUTION_VERSION] | **Ratified**: [RATIFICATION_DATE] | **Last Amended**: [LAST_AMENDED_DATE]
-<!-- Example: Version: 2.1.1 | Ratified: 2025-06-13 | Last Amended: 2025-07-16 -->
+**Version**: 1.0.0 | **Ratified**: 2025-01-01 | **Last Amended**: 2025-01-01

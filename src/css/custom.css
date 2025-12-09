@@ -1,0 +1,147 @@
+/**
+ * Any CSS included here will be global. The classic template
+ * bundles Infima by default. Infima is a CSS framework designed to
+ * work well for content-centric websites.
+ */
+
+/* You can override the default Infima variables here. */
+:root {
+  --ifm-color-primary: #6a0dad; /* Purple for robotics/tech */
+  --ifm-color-primary-dark: #5a0b9d;
+  --ifm-color-primary-darker: #4a098d;
+  --ifm-color-primary-darkest: #3a077d;
+  --ifm-color-primary-light: #7a1dc7;
+  --ifm-color-primary-lighter: #8a2dc7;
+  --ifm-color-primary-lightest: #ba6de9;
+  --ifm-color-secondary: #000000; /* Black secondary */
+  --ifm-code-font-size: 95%;
+  --docusaurus-highlighted-code-line-bg: rgba(106, 13, 173, 0.15);
+  --ifm-background-color: #ffffff; /* White background */
+  --ifm-background-surface-color: #ffffff; /* White surface */
+}
+
+/* For readability concerns, you should choose a lighter palette in dark mode. */
+[data-theme='dark'] {
+  --ifm-color-primary: #a45deb;
+  --ifm-color-primary-dark: #8c3df0;
+  --ifm-color-primary-darker: #7a2df0;
+  --ifm-color-primary-darkest: #681ed0;
+  --ifm-color-primary-light: #b87df0;
+  --ifm-color-primary-lighter: #c69df2;
+  --ifm-color-primary-lightest: #e4d0f7;
+  --ifm-color-secondary: #ffffff; /* White secondary in dark mode */
+  --docusaurus-highlighted-code-line-bg: rgba(164, 93, 235, 0.2);
+  --ifm-background-color: #000000; /* Black background */
+  --ifm-background-surface-color: #000000; /* Black surface */
+}
+
+/* Custom styles for textbook */
+.textbook-module {
+  border-left: 4px solid var(--ifm-color-primary);
+  padding-left: 1rem;
+  margin: 1rem 0;
+}
+
+.textbook-exercise {
+  background-color: #f8f9fa;
+  border: 1px solid #e9ecef;
+  border-left: 4px solid var(--ifm-color-primary);
+  border-radius: 0.5rem;
+  padding: 1rem;
+  margin: 1rem 0;
+}
+
+[data-theme='dark'] .textbook-exercise {
+  background-color: #1a1a1a;
+  border: 1px solid #4a4a4a;
+  border-left: 4px solid var(--ifm-color-primary);
+}
+
+.textbook-code-example {
+  background-color: #f5f5f5;
+  border-radius: 0.3rem;
+  padding: 0.8rem;
+  overflow-x: auto;
+}
+
+[data-theme='dark'] .textbook-code-example {
+  background-color: #1a1a1a;
+  border: 1px solid #4a4a4a;
+}
+
+/* Improve typography for readability */
+.markdown h1, .markdown h2, .markdown h3 {
+  font-weight: 600;
+  color: var(--ifm-color-primary);
+}
+
+.markdown p {
+  line-height: 1.7;
+  margin-bottom: 1rem;
+}
+
+/* Navigation sidebar styling */
+.menu__list-item .textbook-module-label {
+  font-weight: 600;
+  color: var(--ifm-color-primary);
+}
+
+/* Additional purple & black theme styles */
+.navbar {
+  background-color: #000000;
+  color: #ffffff;
+}
+
+.navbar__brand {
+  color: #ffffff;
+}
+
+.navbar__link {
+  color: #ffffff;
+}
+
+.navbar__link:hover {
+  color: var(--ifm-color-primary);
+}
+
+.hero {
+  background: linear-gradient(135deg, #000000 0%, #4a098d 100%);
+}
+
+.hero__title {
+  color: #ffffff;
+}
+
+.hero__subtitle {
+  color: #ffffff;
+}
+
+.button--secondary {
+  background-color: #000000;
+  border-color: #000000;
+  color: #ffffff;
+}
+
+.button--secondary:hover {
+  background-color: #6a0dad;
+  border-color: #6a0dad;
+  color: #ffffff;
+}
+
+.card {
+  border: 1px solid var(--ifm-color-primary);
+}
+
+.card__header {
+  background-color: var(--ifm-color-primary);
+  color: white;
+}
+
+[data-theme='dark'] .card__header {
+  background-color: #3a077d;
+  color: white;
+}
+
+.breadcrumbs__item--active a {
+  color: var(--ifm-color-primary);
+}

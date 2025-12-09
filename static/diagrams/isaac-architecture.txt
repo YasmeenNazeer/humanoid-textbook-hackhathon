@@ -1,0 +1,49 @@
+# Isaac Architecture
+
+The NVIDIA Isaac platform architecture consists of several key components that work together to enable AI-powered robotics:
+
+```
++-----------------------+
+|     Applications      |
+|  (Navigation, Manip.  |
+|   Perception, etc.)   |
++-----------------------+
+           |
+           v
++-----------------------+
+|    Behavior Trees     |
+|  (Task-level logic)   |
++-----------------------+
+           |
+           v
++-----------------------+
+|   Planning Systems    |
+|  (Path, Motion, Task) |
++-----------------------+
+           |
+           v
++-----------------------+
+|   Control Systems     |
+|  (Trajectory, Joint)  |
++-----------------------+
+           |
+           v
++-----------------------+
+|   Perception Stack    |
+| (Detection, Tracking) |
++-----------------------+
+           |
+           v
++-----------------------+
+|     Isaac ROS         |
+| (Hardware interfaces) |
++-----------------------+
+           |
+           v
++-----------------------+
+|    Hardware Layer     |
+|  (GPU, Sensors, etc.) |
++-----------------------+
+```
+
+High-level overview of the Isaac platform stack for robotics applications.
